@@ -1,0 +1,13 @@
+{
+  "recipient": {"name": "Beispiel Cloud GmbH", "extra": "Frau Kim Muster", "street": "Wolkenweg 5", "postcode": "10117", "city": "Berlin"},
+  "date": "2026-11-25",
+  "subject": "Bewerbung als Werkstudent Cloud Engineering",
+  "salutation": "Sehr geehrte Frau Muster,",
+  "body": [
+    "Ihre Integrationsplattform verbindet genau die Systeme, mit denen ich mich in meinem Studium und in meinen Projekten beschäftige: SAP auf der einen Seite, AWS auf der anderen. Deshalb bewerbe ich mich als Werkstudent in Ihrem Platform-Team.",
+    "In meinem Projekt sap-event-bridge habe ich Bestellereignisse aus SAP über EventBridge und Lambda verarbeitet, mit Dead-Letter-Queue, idempotenter Speicherung in DynamoDB und Infrastruktur als CloudFormation-Vorlage. Die Tests laufen automatisch in GitHub Actions. Terraform kenne ich bisher aus Tutorials und arbeite mich gerne tiefer ein.",
+    "Aus zwei Jahren in der Logistik bringe ich mit, worauf es im Betrieb ankommt: Prozesse messen, Fehler früh finden und verständlich dokumentieren. Im Personalwesen habe ich das Onboarding für über 300 neue Mitarbeitende pro Saison koordiniert.",
+    "Ich studiere Informatik im 5. Semester und kann ab Januar 2027 20 Stunden pro Woche arbeiten, in den Semesterferien gern mehr. Ich freue mich auf ein Gespräch mit Ihnen."
+  ],
+  "enclosures": ["Lebenslauf", "Immatrikulationsbescheinigung", "Zeugnisse"]
+}
