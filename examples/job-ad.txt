@@ -1,0 +1,16 @@
+Werkstudent (m/w/d) Cloud Engineering – Berlin
+
+Die Beispiel Cloud GmbH betreibt Integrationsplattformen für Mittelständler. Für unser Platform-Team suchen wir ab Januar einen Werkstudenten (m/w/d) mit 16–20 Stunden pro Woche.
+
+Deine Aufgaben:
+- Du entwickelst serverlose Integrationen auf AWS (Lambda, EventBridge, SQS) mit Python
+- Du schreibst Infrastructure as Code mit Terraform oder CloudFormation
+- Du automatisierst Tests und Deployments in GitHub Actions
+- Du unterstützt beim Monitoring mit CloudWatch
+
+Dein Profil:
+- Eingeschriebenes Studium der Informatik oder Wirtschaftsinformatik
+- Erste Erfahrung mit AWS und Python, idealerweise mit Docker
+- Grundkenntnisse in SQL und REST-APIs
+- Gute Deutsch- und Englischkenntnisse
+- Erfahrung mit SAP-Schnittstellen ist ein Plus
