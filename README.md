@@ -9,7 +9,7 @@ German layout, AGG-aware checks and a job-ad keyword match. Pure Python, no depe
 - [x] Checks: AGG-aware personal data, gaps, language levels, Werkstudent rules, grade conversion
 - [x] A4 CV and cover letter in the German layout, plus plain text
 - [x] Job-ad keyword match: tools and skills the CV misses
-- [ ] Command line: init, check, render, letter, grade, match
+- [x] Command line: init, check, render, letter, grade, match
 - [ ] Claude skill (SKILL.md) and full documentation
 
 ```bash

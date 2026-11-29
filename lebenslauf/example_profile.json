@@ -1,0 +1,81 @@
+{
+  "language": "de",
+  "target": {
+    "role": "Werkstudent Cloud Engineering",
+    "type": "werkstudent",
+    "company": "Beispiel Cloud GmbH",
+    "availability": {"hours_per_week": 20, "from": "2027-01"}
+  },
+  "personal": {
+    "name": "Alex Beispiel",
+    "email": "alex.beispiel@example.org",
+    "phone": "+49 30 1234567",
+    "street": "Musterstraße 12",
+    "postcode": "10115",
+    "city": "Berlin",
+    "github": "github.com/alex-beispiel",
+    "linkedin": "linkedin.com/in/alex-beispiel"
+  },
+  "summary": "Informatikstudent im 5. Semester mit Schwerpunkt Cloud und Datenintegration. Zwei Jahre Erfahrung in der Logistik, wo ich Prozesse mit Daten verbessert habe. Suche eine Werkstudentenstelle, in der ich AWS und Python täglich einsetze.",
+  "experience": [
+    {
+      "title": "Studentische Aushilfe Personalwesen",
+      "org": "Logistikzentrum Beispiel",
+      "place": "Berlin",
+      "start": "2025-04",
+      "end": "",
+      "bullets": [
+        "Onboarding für über 300 neue Mitarbeitende pro Saison koordiniert, Wartezeit am ersten Tag um 40 % gesenkt",
+        "Einstellungsdaten aus drei Tabellen in eine automatisierte Auswertung mit Python überführt",
+        "Hiring-Bericht mit Lessons Learned für die Standortleitung mitverfasst"
+      ]
+    },
+    {
+      "title": "Mitarbeiter Warenausgang",
+      "org": "Logistikzentrum Beispiel",
+      "place": "Berlin",
+      "start": "2024-02",
+      "end": "2025-03",
+      "bullets": [
+        "Kommissionierung mit einer Fehlerquote nahe null über zwölf Monate",
+        "Zwei Verbesserungsvorschläge zur Ergonomie eingereicht, einer davon am Standort umgesetzt"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Informatik",
+      "org": "Beispiel Hochschule",
+      "place": "Berlin",
+      "start": "2024-10",
+      "end": "2028-03",
+      "details": ["Schwerpunkte: Cloud Computing, Datenbanken, Machine Learning"]
+    },
+    {
+      "degree": "Allgemeine Hochschulreife",
+      "org": "Beispiel-Gymnasium",
+      "place": "Hamburg",
+      "start": "2016-08",
+      "end": "2023-06",
+      "grade": "1,9"
+    }
+  ],
+  "projects": [
+    {"name": "sap-event-bridge", "description": "Ereignisgesteuerte Integration von SAP-Bestellungen nach AWS mit Dead-Letter-Queue und Idempotenz", "tech": ["AWS Lambda", "EventBridge", "CloudFormation", "Python"], "url": "github.com/alex-beispiel/sap-event-bridge"},
+    {"name": "share-safe", "description": "Werkzeug, das Logs vor dem Teilen von API-Schlüsseln und personenbezogenen Daten befreit", "tech": ["Python"]}
+  ],
+  "skills": [
+    {"group": "Cloud", "items": ["AWS (Lambda, S3, DynamoDB, EventBridge)", "CloudFormation", "SAP Business Data Cloud"]},
+    {"group": "Programmierung", "items": ["Python", "SQL", "JavaScript", "Git"]},
+    {"group": "Methoden", "items": ["Lean", "Test-Driven Development", "CI mit GitHub Actions"]}
+  ],
+  "languages": [
+    {"name": "Englisch", "level": "C1"},
+    {"name": "Deutsch", "level": "B1", "note": "B2-Kurs läuft"},
+    {"name": "Hindi", "level": "Muttersprache"}
+  ],
+  "certifications": [
+    {"name": "SAP Certified Associate – SAP Business Data Cloud", "issuer": "SAP", "date": "2026"}
+  ],
+  "interests": ["Schreiben", "Schach"]
+}

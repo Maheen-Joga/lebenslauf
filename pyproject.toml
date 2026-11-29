@@ -16,8 +16,14 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 
+[project.scripts]
+lebenslauf = "lebenslauf.cli:main"
+
 [tool.setuptools]
 packages = ["lebenslauf"]
+
+[tool.setuptools.package-data]
+lebenslauf = ["example_profile.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
